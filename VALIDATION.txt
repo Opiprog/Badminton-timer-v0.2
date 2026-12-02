@@ -1,0 +1,13 @@
+Validation completed on 2026-12-02
+
+- Python syntax compilation: PASSED (main.py, timer_engine.py, tests/test_timer_engine.py)
+- Timer state-machine tests: PASSED (5/5)
+  - Two-game automatic sequence and completion
+  - Pause freezes countdown
+  - Zero-second changeover
+  - Ten-second warning event
+  - Settings validation
+- Kivy module import: PASSED with Kivy 2.3.1
+- Bundled alarm.wav and warning.wav: generated as mono 44.1 kHz PCM WAV
+- Full GUI launch: not rendered in the build container because it has no display/OpenGL library
+- Android APK build: supplied via buildozer.spec and GitHub Actions workflow; APK was not compiled in this container

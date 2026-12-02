@@ -1,0 +1,18 @@
+BADMINTON COURT TIMER — ANDROID QUICK START
+
+This is a Python/Kivy Android project. Android needs it packaged as an APK.
+
+FASTEST METHOD
+1. Upload every file/folder from this project to a GitHub repository.
+2. In GitHub, open Actions > Build Android APK > Run workflow.
+3. When complete, download the Badminton-Court-Timer-Android artifact.
+4. Unzip it and install the APK on the Android phone/tablet.
+
+USING THE TIMER
+- Press START: the app says “Game 1” and begins the game countdown.
+- At zero: it says “End of Game 1”, sounds the alarm, and starts changeover.
+- The next game starts automatically and is announced.
+- Open SETTINGS to change total games, game duration, changeover, or speech.
+- Keep Android media volume turned up.
+
+See README.md for full instructions.
